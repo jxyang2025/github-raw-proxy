@@ -1,0 +1,11 @@
+# wrangler.toml
+name = "github-raw-proxy"
+compatibility_date = "2025-10-21"
+main = "src/index.js"  # 使用 .js
+
+# 如果有自定义域名，取消注释并修改
+# route = "example.com/gh/*"
+# zone_id = "your-zone-id"
+
+# 使用pages（如果需要）
+# pages_build_output_dir = "./dist"
